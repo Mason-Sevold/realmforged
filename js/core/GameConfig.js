@@ -1,0 +1,45 @@
+export const GAME_WIDTH = 960;
+export const GAME_HEIGHT = 640;
+
+export const WORLD_WIDTH = 7000;
+export const WORLD_HEIGHT = 5200;
+export const OVERWORLD_WIDTH = 4800;
+export const TILE_SIZE = 64;
+
+export const PLAYER = {
+  SPEED: 180,
+  MAX_HEALTH: 100,
+  ATTACK_RANGE: 240,
+  ATTACK_ARC_DEGREES: 100,
+  ATTACK_COOLDOWN_MS: 340,
+  INVULNERABLE_MS: 500,
+  BASE_DAMAGE: 8,
+};
+
+export const RESOURCE_NODE = {
+  TREE_HEALTH: 3,
+  ROCK_HEALTH: 4,
+  RESPAWN_MS: 20000,
+};
+
+export const SLIME = {
+  HEALTH: 20,
+  DAMAGE: 6,
+  SPEED: 60,
+  AGGRO_RANGE: 160,
+  ATTACK_RANGE: 28,
+  ATTACK_COOLDOWN_MS: 900,
+  XP: 12,
+};
+
+export const DEPTHS = {
+  BACKDROP: -20,
+  WATER: -10,
+  GROUND: 0,
+  DECOR: 3,
+  RESOURCE: 5,
+  ENEMY: 8,
+  PLAYER: 10,
+  PROJECTILE: 12,
+  UI: 100,
+};
